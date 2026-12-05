@@ -1,19 +1,10 @@
 {
   "penale": [
     {
-      "title": "Messa alla prova esclusa per il reato meno grave e ammessa per quello più grave: la Consulta corregge la norma",
-      "link": "https://www.ildubbio.news/news/giustizia/53654/consulta-messa-alla-prova-favoreggiamento-reale-sentenza-209.html",
-      "image": "https://www.ildubbio.news/resizer/300/200/true/import/2024_12_11/1765737607255.webp--la_sede_della_consulta.webp",
-      "description": "La Corte costituzionale ha esteso la messa alla prova anche a chi è accusato di favoreggiamento reale, reato meno grave, correggendo una norma che la escludeva. La questione era stata sollevata dal gup di Taranto.",
-      "date": "04/12/2026",
-      "source": "ildubbio.news",
-      "ai": true
-    },
-    {
       "title": "Sinistro stradale e omissione di soccorso: la presenza di altri passanti non autorizza il conducente ad andarsene",
       "link": "https://www.altalex.com/documents/2026/12/03/sinistro-stradale-omissione-soccorso-presenza-altri-passanti-non-autorizza-conducente-andarsene",
       "image": "",
-      "description": "Chi causa un sinistro stradale con danni a persone deve prestare assistenza. La presenza di altri passanti non lo autorizza ad andarsene. Il dolo sussiste se il conducente sa del sinistro e dei possibili danni e vuole…",
+      "description": "Chi causa un incidente con danni a persone deve prestare assistenza: la presenza di altri passanti non lo esonera. Allontanarsi sapendo del danno può costituire omissione di soccorso.",
       "date": "03/12/2026",
       "source": "altalex.com",
       "ai": true
@@ -22,7 +13,7 @@
       "title": "Violenza privata: parcheggiare davanti a una porta per impedirne l'uso integra il reato",
       "link": "https://news.avvocatoandreani.it/articoli/violenza-privata-parcheggiare-davanti-porta-impedirne-uso-integra-reato-109030.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/auto-ostruisce-accesso-negozio_large.webp",
-      "description": "Secondo la Cassazione (sentenza n. 41445), parcheggiare ripetutamente auto per impedire o rendere molto difficile l'uso di una porta integra il reato di violenza privata, anche se l'apertura è abusiva.",
+      "description": "Secondo la Cassazione (sent. n. 41445), parcheggiare auto più volte per impedire o rendere molto difficile l'uso di una porta integra il reato di violenza privata, anche se la porta è abusiva.",
       "date": "30/11/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -31,46 +22,55 @@
       "title": "Intercettazioni per reati diversi: basta una motivazione implicita sull’indispensabilità",
       "link": "https://www.altalex.com/documents/2026/12/04/intercettazioni-reati-diversi-motivazione-implicita-indispensabilita",
       "image": "",
-      "description": "Secondo la Cassazione (sez. VI, n. 36940), i risultati di intercettazioni disposte in un altro procedimento sono utilizzabili anche se la loro indispensabilità è motivata solo implicitamente.",
+      "description": "La Cassazione (sent. n. 36940) ha stabilito che le intercettazioni disposte in un altro procedimento sono utilizzabili anche se la loro indispensabilità è motivata solo in modo implicito.",
       "date": "04/12/2026",
       "source": "altalex.com",
       "ai": true
     },
     {
-      "title": "L'istigazione a commettere un reato: il nuovo Decreto Sicurezza",
-      "link": "https://news.avvocatoandreani.it/articoli/istigazione-commettere-reato-nuovo-decreto-sicurezza-108982.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/giustizia/aula-parlamento-decreto-sicurezza_large.webp",
-      "description": "L'articolo ricorda che l'art. 414 c.p. punisce chi istiga pubblicamente a commettere reati per il solo fatto dell'istigazione, a tutela dell'ordine pubblico, e analizza il nuovo Decreto Sicurezza.",
-      "date": "06/11/2026",
-      "source": "news.avvocatoandreani.it",
+      "title": "Peculato e truffa aggravata: la Cassazione ne precisa i tratti distintivi",
+      "link": "https://www.altalex.com/documents/news/2026/12/02/peculato-truffa-aggravata-cassazione-precisa-tratti-distintivi",
+      "image": "",
+      "description": "La Cassazione (sent. n. 31240/2026) chiarisce che peculato e truffa aggravata si distinguono in base a come il funzionario ottiene il possesso del denaro o del bene.",
+      "date": "02/12/2026",
+      "source": "altalex.com",
       "ai": true
     },
     {
-      "title": "Sorveglianza in tilt e udienze lumaca. I detenuti rinunciano a cambiare vita",
-      "link": "https://www.ildubbio.news/news/carcere/53656/sorveglianza-verona-venezia-csm-camera-penale.html",
-      "image": "https://www.ildubbio.news/resizer/300/200/true/2026_12_04/Polizia_penitenziaria-1796374148756.jpg--sistemi_di_sorveglianza_controllati_dalla_polizia_penitenziaria.webp?1796374148844",
-      "description": "Nei casi di Verona e Venezia emergono tempi lunghi nella magistratura di sorveglianza: pratiche bloccate, udienze fissate dopo oltre un anno e ritardi nella liquidazione del patrocinio a spese dello Stato.",
-      "date": "04/12/2026",
+      "title": "Esposto all’Ordine e diffamazione: va verificata in concreto la verità dei fatti denunciati",
+      "link": "https://www.altalex.com/documents/2026/12/02/esposto-ordine-diffamazione-verificata-concreto-verita-fatti-denunciati",
+      "image": "",
+      "description": "Un esposto all'Ordine contro un avvocato può rientrare nel diritto di critica se i fatti sono veri o ritenuti ragionevolmente tali. La verità va accertata in concreto, non esclusa solo perché poco plausibile.",
+      "date": "02/12/2026",
+      "source": "altalex.com",
+      "ai": true
+    },
+    {
+      "title": "Entrato in carcere a 27 anni, uscito dopo 32 da innocente: Beniamino Zuncheddu chiede allo Stato 16,5 milioni",
+      "link": "https://www.ildubbio.news/news/giustizia/53679/zuncheddu-risarcimento-16-milioni-errore-giudiziario.html",
+      "image": "https://www.ildubbio.news/resizer/300/200/true/2026_12_05/Imagoeconomica_2235413-1796464749787.jpg--beniamino_zuncheddu___vittima_di_errore_giudiziario.webp?1796464750709",
+      "description": "Beniamino Zuncheddu, assolto dopo oltre 32 anni di carcere, chiede allo Stato 16,5 milioni di euro di riparazione. Il testimone che lo accusò ha poi detto che il riconoscimento fu pilotato.",
+      "date": "05/12/2026",
       "source": "ildubbio.news",
       "ai": true
     }
   ],
   "famiglia": [
     {
-      "title": "Omesso mantenimento dei figli: regalie o acquisti di generi alimentari non sostituiscono l'assegno",
-      "link": "https://news.avvocatoandreani.it/articoli/omesso-mantenimento-figli-regalie-acquisti-generi-alimentari-non-sostituiscono-assegno-108968.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/famiglia/padre-regalo-figlio-giudice-condanna_large.webp",
-      "description": "La Cassazione chiarisce che la sola disoccupazione non dimostra l'impossibilità di pagare il mantenimento dei figli. Regali o spesa di generi alimentari non sostituiscono l'assegno, e l'inadempimento prolungato esclude…",
-      "date": "30/10/2026",
+      "title": "Revisione dell'assegno divorzile: la fine di una trattenuta pensionistica non basta a revocarlo",
+      "link": "https://news.avvocatoandreani.it/articoli/revisione-assegno-divorzile-fine-trattenuta-pensionistica-non-basta-revocarlo-109043.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/famiglia/assegno-divorzile-tribunale-sentenza-divorzio_large.webp",
+      "description": "Il Tribunale di Termini Imerese (sent. 1775/2026) stabilisce che la fine di una trattenuta sulla pensione dell'ex coniuge e nuove spese del debitore non provate non bastano a rivedere o revocare l'assegno divorzile.",
+      "date": "03/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     },
     {
-      "title": "Revisione dell'assegno divorzile: la fine di una trattenuta pensionistica non basta a revocarlo",
-      "link": "https://news.avvocatoandreani.it/articoli/revisione-assegno-divorzile-fine-trattenuta-pensionistica-non-basta-revocarlo-109043.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/famiglia/assegno-divorzile-tribunale-sentenza-divorzio_large.webp",
-      "description": "Il Tribunale di Termini Imerese ha stabilito che la fine di una trattenuta sulla pensione dell'ex coniuge, già nota al divorzio, non basta a rivedere o revocare l'assegno divorzile. Anche le nuove spese del debitore, se…",
-      "date": "03/12/2026",
+      "title": "Omesso mantenimento dei figli: regalie o acquisti di generi alimentari non sostituiscono l'assegno",
+      "link": "https://news.avvocatoandreani.it/articoli/omesso-mantenimento-figli-regalie-acquisti-generi-alimentari-non-sostituiscono-assegno-108968.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/famiglia/padre-regalo-figlio-giudice-condanna_large.webp",
+      "description": "La Cassazione (sent. 36101/2026) chiarisce che la sola disoccupazione non prova l'impossibilità di pagare il mantenimento dei figli e che regali o spesa alimentare non lo sostituiscono.",
+      "date": "30/10/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     },
@@ -78,7 +78,7 @@
       "title": "Divorzio congiunto: la revoca del consenso di un coniuge non rende improcedibile la domanda",
       "link": "https://news.avvocatoandreani.it/articoli/divorzio-congiunto-revoca-consenso-coniuge-non-rende-improcedibile-domanda-109015.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/divorzio-revoca-consenso-domamda-congiunta_large.webp",
-      "description": "La Corte d'Appello di Bologna ha stabilito che, dopo la separazione passata in giudicato, la revoca unilaterale del consenso di un coniuge non rende improcedibile il divorzio congiunto. Il giudice verifica i presupposti…",
+      "description": "La Corte d'Appello di Bologna (sent. 2135/2026) stabilisce che, nel divorzio congiunto, la revoca del consenso di un coniuge non rende improcedibile la domanda: il giudice verifica i presupposti e può confermare le…",
       "date": "20/11/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -87,7 +87,7 @@
       "title": "Assegno unico: con affido condiviso spetta per intero al genitore collocatario",
       "link": "https://news.avvocatoandreani.it/articoli/assegno-unico-affido-condiviso-spetta-intero-genitore-collocatario-109005.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/assegno-unico-in-tribunale_large.webp",
-      "description": "Secondo la Cassazione (ord. n. 29000/2026), se il figlio è collocato prevalentemente presso un genitore, l'assegno unico può essere assegnato interamente a lui, anche insieme al mantenimento, senza ripartirlo a metà.",
+      "description": "La Cassazione (ord. 29000/2026) afferma che l'assegno unico può spettare interamente al genitore collocatario, anche insieme al mantenimento, senza essere diviso a metà con l'altro genitore.",
       "date": "17/11/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -96,7 +96,7 @@
       "title": "Comodato familiare: sì alla restituzione per bisogno urgente e imprevisto del comodante",
       "link": "https://news.avvocatoandreani.it/articoli/comodato-familiare-restituzione-bisogno-urgente-imprevisto-comodante-109036.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/condominio-casa/comodato-consegna-chiavi-separazione_large.webp",
-      "description": "Il Tribunale di Roma ha stabilito che il comodante può chiedere la restituzione dell'immobile concesso alla figlia se sopravviene un bisogno urgente e imprevisto, come un peggioramento economico dopo la separazione.…",
+      "description": "Il Tribunale di Roma (sent. 14312/2026) ammette il rilascio della casa data in comodato alla figlia se il comodante ha un bisogno urgente e imprevisto, come un peggioramento economico dopo la separazione.",
       "date": "01/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -105,7 +105,7 @@
       "title": "La riscossione di un credito ereditario è accettazione tacita di eredità",
       "link": "https://news.avvocatoandreani.it/articoli/riscossione-credito-ereditario-accettazione-tacita-eredita-109026.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/testamento-eredita-consegna-soldi_large.webp",
-      "description": "La riscossione dei canoni di locazione di immobili ereditari è un atto di disposizione del patrimonio, non un atto conservativo. Per questo costituisce accettazione tacita dell'eredità.",
+      "description": "Secondo la sentenza, riscuotere i canoni di immobili ereditati non è un atto solo conservativo ma un atto di disposizione, che costituisce accettazione tacita dell'eredità.",
       "date": "26/11/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -116,7 +116,7 @@
       "title": "Patrocinio infedele: quando la condotta dell'avvocato diventa reato ex art. 380 c.p.",
       "link": "https://news.avvocatoandreani.it/articoli/patrocinio-infedele-quando-condotta-avvocato-diventa-reato-art-380-108943.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/avvocati/vignetta-avvocato-assente-aula_large.webp",
-      "description": "Per la Cassazione (sent. n. 32866/2026) il patrocinio infedele esige una violazione consapevole dei doveri e un danno al cliente, anche morale o di chance, legato alla condotta.",
+      "description": "Per il patrocinio infedele serve la violazione consapevole dei doveri professionali e un danno all'assistito, anche morale o di chance, legato alla condotta. Non deve essere l'unica causa.",
       "date": "15/10/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -169,28 +169,10 @@
   ],
   "giurisprudenza": [
     {
-      "title": "Addebito della separazione: la crisi coniugale e onere della prova",
-      "link": "https://news.avvocatoandreani.it/articoli/addebito-separazione-crisi-coniugale-onere-prova-109029.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/donna-conta-soldi-bambino-uomo_large.webp",
-      "description": "Per ottenere l'addebito della separazione non basta la violazione dei doveri coniugali: bisogna provare che abbia causato la crisi. L'onere spetta a chi chiede l'addebito.",
-      "date": "27/11/2026",
-      "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
-      "title": "Assegno sociale e assegno divorzile non percepito: illegittimo il recupero dell'indebito INPS",
-      "link": "https://news.avvocatoandreani.it/articoli/assegno-sociale-assegno-divorzile-non-percepito-illegittimo-recupero-indebito-inps-109021.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/soldi/inps-assegno-sociale-assegno-divorzile_large.webp",
-      "description": "Per l'assegno sociale conta solo il reddito effettivamente incassato. L'assegno divorzile mai riscosso non va calcolato, quindi l'INPS non può recuperare somme per questo motivo.",
-      "date": "24/11/2026",
-      "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
-      "title": "Indebito assistenziale: non necessario il previo ricorso amministrativo",
-      "link": "https://news.avvocatoandreani.it/articoli/indebito-assistenziale-non-necessario-previo-ricorso-amministrativo-109037.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/fisco/ufficio-inps-ricorso-amministrativo-croce_large.webp",
-      "description": "Secondo la Cassazione (ord. n. 29306/2026), chi vuole contestare la richiesta di restituzione di un indebito assistenziale già avanzata dall'ente non deve prima fare ricorso amministrativo.",
+      "title": "Divieto di spostamento per restrizioni sanitare: sì al rimborso del biglietto aereo",
+      "link": "https://news.avvocatoandreani.it/articoli/divieto-spostamento-restrizioni-sanitare-rimborso-biglietto-aereo-109038.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/luoghi/richiesta-rimborso-biglietto-aereo_large.webp",
+      "description": "Il Giudice di Pace di Pomigliano d'Arco riconosce il rimborso del biglietto aereo quando le restrizioni ai viaggi rendono impossibile lo spostamento. Il passeggero può chiedere la restituzione del prezzo pagato.",
       "date": "02/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -199,17 +181,26 @@
       "title": "Disservizi telefonici: gli indennizzi AGCOM spettano anche davanti al giudice ordinario",
       "link": "https://news.avvocatoandreani.it/articoli/disservizi-telefonici-indennizzi-agcom-spettano-anche-davanti-giudice-ordinario-109035.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/internet-ai/internet-donna-arrabbiata-senza-connessione_large.webp",
-      "description": "Il Giudice di Pace di Foggia applica il regolamento AGCOM sugli indennizzi per disservizi telefonici anche in giudizio ordinario, superando i limiti della Carta dei servizi e senza prova del danno.",
+      "description": "Il Giudice di Pace di Foggia applica direttamente il Regolamento AGCOM: gli indennizzi per disservizi telefonici spettano anche davanti al giudice ordinario, senza limiti della Carta dei servizi e senza provare il danno.",
       "date": "01/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     },
     {
-      "title": "Divieto di spostamento per restrizioni sanitare: sì al rimborso del biglietto aereo",
-      "link": "https://news.avvocatoandreani.it/articoli/divieto-spostamento-restrizioni-sanitare-rimborso-biglietto-aereo-109038.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/luoghi/richiesta-rimborso-biglietto-aereo_large.webp",
-      "description": "Il Giudice di Pace di Pomigliano d'Arco riconosce al passeggero il rimborso del biglietto aereo quando, per restrizioni sopravvenute ai viaggi, il trasferimento non può più essere effettuato.",
-      "date": "02/12/2026",
+      "title": "Assegno sociale e assegno divorzile non percepito: illegittimo il recupero dell'indebito INPS",
+      "link": "https://news.avvocatoandreani.it/articoli/assegno-sociale-assegno-divorzile-non-percepito-illegittimo-recupero-indebito-inps-109021.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/soldi/inps-assegno-sociale-assegno-divorzile_large.webp",
+      "description": "Il Tribunale di Enna stabilisce che per l'assegno sociale conta solo il reddito effettivamente percepito, non quello potenziale. Un assegno divorzile mai riscosso non va computato e l'INPS non può recuperare l'indebito.",
+      "date": "24/11/2026",
+      "source": "news.avvocatoandreani.it",
+      "ai": true
+    },
+    {
+      "title": "Addebito della separazione: la crisi coniugale e onere della prova",
+      "link": "https://news.avvocatoandreani.it/articoli/addebito-separazione-crisi-coniugale-onere-prova-109029.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/donna-conta-soldi-bambino-uomo_large.webp",
+      "description": "La Corte d'Appello de L'Aquila chiarisce che per l'addebito della separazione non basta la violazione dei doveri coniugali: va provato che abbia inciso sulla crisi. Un budget familiare sproporzionato può violare…",
+      "date": "27/11/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     },
@@ -217,8 +208,17 @@
       "title": "Auto difettosa: diritto alla riduzione del prezzo",
       "link": "https://news.avvocatoandreani.it/articoli/auto-difettosa-diritto-riduzione-prezzo-109042.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/civile/scambio-di-contanti-davanti-al-concessionario_large.webp",
-      "description": "Il concessionario risponde verso l'acquirente dei difetti già presenti alla consegna, senza scaricarli sul produttore. Se i vizi compaiono subito, vale una presunzione a favore dell'acquirente.",
+      "description": "La Cassazione chiarisce che il concessionario risponde direttamente verso l'acquirente dei difetti esistenti alla consegna, senza scaricare la responsabilità sul produttore. Se i vizi emergono subito dopo, opera una…",
       "date": "03/12/2026",
+      "source": "news.avvocatoandreani.it",
+      "ai": true
+    },
+    {
+      "title": "Noleggio auto sostitutiva per fermo tecnico: basta provare l'obbligazione assunta, non l'esborso",
+      "link": "https://news.avvocatoandreani.it/articoli/noleggio-auto-sostitutiva-fermo-tecnico-basta-provare-obbligazione-assunta-non-esborso-109018.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/circolazione/fermo-tecnico-noleggio-auto_large.webp",
+      "description": "Il Tribunale di Roma stabilisce che chi subisce un fermo tecnico non deve provare di aver già pagato né la necessità dell'auto sostitutiva: basta la prova dell'impegno a pagarne il noleggio, anche con fattura pro forma.",
+      "date": "24/11/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     }
