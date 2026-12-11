@@ -1,37 +1,28 @@
 {
   "penale": [
     {
+      "title": "Omissione di soccorso: la presenza di altri passanti non esclude il reato",
+      "link": "https://www.altalex.com/documents/news/2026/12/11/omissione-soccorso-presenza-altri-passanti-non-esclude-reato",
+      "image": "",
+      "description": "Per la Cassazione (sent. n. 38985/2026), la presenza di altri passanti che assistono la vittima non esclude l'obbligo del conducente di prestare soccorso. Il reato di omissione di soccorso resta quindi configurabile.",
+      "date": "11/12/2026",
+      "source": "altalex.com",
+      "ai": true
+    },
+    {
       "title": "Violenza privata: parcheggiare davanti a una porta per impedirne l'uso integra il reato",
       "link": "https://news.avvocatoandreani.it/articoli/violenza-privata-parcheggiare-davanti-porta-impedirne-uso-integra-reato-109030.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/auto-ostruisce-accesso-negozio_large.webp",
-      "description": "Secondo la Cassazione, parcheggiare ripetutamente le auto per impedire o rendere molto difficile l'uso di una porta integra il reato di violenza privata, anche se la porta è abusiva dal punto di vista edilizio.",
+      "description": "Per la Cassazione (sent. n. 41445) parcheggiare ripetutamente auto per impedire o ostacolare molto l'uso di una porta integra violenza privata, anche se la porta è abusiva dal punto di vista edilizio.",
       "date": "30/11/2026",
       "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
-      "title": "Zuncheddu: «Mi hanno rubato 33 anni di vita, ora lo Stato mi restituisca quello che resta»",
-      "link": "https://www.ildubbio.news/news/giustizia/53753/zuncheddu-mi-hanno-rubato-33-anni-di-vita-ora-lo-stato-mi-restituisca-quello-che-resta.html",
-      "image": "https://www.ildubbio.news/resizer/300/200/true/2026_12_10/25018599_small-1796924031639.jpg--zuncheddu___mi_hanno_rubato_33_anni_di_vita__ora_lo_stato_mi_restituisca_quello_che_resta_.webp?1796924031739",
-      "description": "Un ex pastore sardo, assolto da innocente dopo quasi 33 anni di carcere, chiede allo Stato un risarcimento di 16 milioni di euro per l'ingiusta detenzione subita.",
-      "date": "10/12/2026",
-      "source": "ildubbio.news",
-      "ai": true
-    },
-    {
-      "title": "Intercettazioni per reati diversi: basta una motivazione implicita sull’indispensabilità",
-      "link": "https://www.altalex.com/documents/2026/12/04/intercettazioni-reati-diversi-motivazione-implicita-indispensabilita",
-      "image": "",
-      "description": "La Cassazione ritiene utilizzabili le intercettazioni disposte in un altro procedimento anche quando la valutazione della loro indispensabilità è solo implicita nel provvedimento.",
-      "date": "04/12/2026",
-      "source": "altalex.com",
       "ai": true
     },
     {
       "title": "Sequestro probatorio: il PM deve motivare durata e finalità del vincolo, non indicarne il termine",
       "link": "https://www.altalex.com/documents/2026/12/09/sequestro-probatorio-pm-motivare-durata-finalita-vincolo-non-indicarne-termine",
       "image": "",
-      "description": "Per il sequestro probatorio di dati informatici il PM non deve indicare un termine preciso di durata nel decreto, ma deve spiegare le ragioni del sequestro e della sua prosecuzione nel tempo.",
+      "description": "Per il sequestro probatorio di dati informatici, il PM non deve indicare già nel decreto un termine preciso di durata, ma deve spiegare ragioni e necessità di mantenere il vincolo nel tempo.",
       "date": "09/12/2026",
       "source": "altalex.com",
       "ai": true
@@ -40,18 +31,27 @@
       "title": "L'istigazione a commettere un reato: il nuovo Decreto Sicurezza",
       "link": "https://news.avvocatoandreani.it/articoli/istigazione-commettere-reato-nuovo-decreto-sicurezza-108982.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/giustizia/aula-parlamento-decreto-sicurezza_large.webp",
-      "description": "L'articolo 414 c.p. punisce chi istiga pubblicamente a commettere reati, anche solo per il fatto dell'istigazione, a tutela dell'ordine pubblico. L'approfondimento lo collega al nuovo decreto sicurezza.",
+      "description": "Chi istiga pubblicamente a commettere uno o più reati è punibile per il solo fatto dell'istigazione, anche se il reato non viene poi commesso. La norma tutela ordine pubblico e sicurezza collettiva.",
       "date": "06/11/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     },
     {
-      "title": "La lotta alla mafia e il paradosso delle misure di prevenzione",
-      "link": "https://www.ildubbio.news/news/commenti/53747/misure-prevenzione-caso-cavallotti-grande-camera-cedu.html",
-      "image": "https://www.ildubbio.news/resizer/300/200/true/import/2017_03_02/1765495626894.webp--la_lotta_alla_mafia_e_il_paradosso_delle_misure_di_prevenzione.webp",
-      "description": "La confisca di prevenzione può colpire anche chi è stato assolto nel processo penale. La Grande Camera della Corte europea dei diritti dell'uomo dovrà stabilire se è compatibile con la presunzione d'innocenza.",
-      "date": "10/12/2026",
-      "source": "ildubbio.news",
+      "title": "Il Rapporto del CPT: sovraffollamento, condizioni di detenzione e tutela dei diritti umani",
+      "link": "https://news.avvocatoandreani.it/articoli/rapporto-cpt-sovraffollamento-condizioni-detenzione-tutela-diritti-umani-109033.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/quattro-detenuti-cella-sovraffollamento_large.webp",
+      "description": "Il Comitato europeo anti-tortura (CPT) ha pubblicato il rapporto sulla visita del 2025 alle carceri italiane. Emerge un quadro preoccupante, con il sovraffollamento come problema centrale delle condizioni di detenzione.",
+      "date": "28/11/2026",
+      "source": "news.avvocatoandreani.it",
+      "ai": true
+    },
+    {
+      "title": "L'esecuzione transfrontaliera delle misure cautelari non detentive",
+      "link": "https://news.avvocatoandreani.it/articoli/esecuzione-transfrontaliera-misure-cautelari-non-detentive-108993.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/uomo-firma-registro-della-polizia-giudiziaria.1_large.webp",
+      "description": "Il d.lgs. 36/2016 regola l'esecuzione in un altro Stato UE, di residenza o lavoro dell'indagato, delle misure cautelari non detentive. Il giudice deve motivare le sue decisioni su tali istanze.",
+      "date": "12/11/2026",
+      "source": "news.avvocatoandreani.it",
       "ai": true
     }
   ],
@@ -60,7 +60,7 @@
       "title": "Spese straordinarie per i figli: senza giustificativi allegati al precetto non si può agire in esecuzione",
       "link": "https://news.avvocatoandreani.it/articoli/spese-straordinarie-figli-senza-giustificativi-allegati-precetto-non-puo-agire-esecuzione-109050.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/studio-legale-precetto-scontrini-spese_large.webp",
-      "description": "Secondo il Tribunale di Como, per agire in esecuzione sulle spese straordinarie dei figli il precetto deve allegare i giustificativi degli esborsi. La mancanza non si può sanare con l'opposizione.",
+      "description": "Il Tribunale di Como ha stabilito che, per il rimborso pro quota delle spese straordinarie dei figli in via esecutiva, il precetto deve allegare i giustificativi degli esborsi. Il vizio non si sana con l'opposizione.",
       "date": "07/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -69,7 +69,7 @@
       "title": "Revisione dell'assegno divorzile: la fine di una trattenuta pensionistica non basta a revocarlo",
       "link": "https://news.avvocatoandreani.it/articoli/revisione-assegno-divorzile-fine-trattenuta-pensionistica-non-basta-revocarlo-109043.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/famiglia/assegno-divorzile-tribunale-sentenza-divorzio_large.webp",
-      "description": "Per il Tribunale di Termini Imerese, la fine di una trattenuta già nota al divorzio e spese non provate non giustificano la revisione o la revoca dell'assegno divorzile.",
+      "description": "Secondo il Tribunale di Termini Imerese, la fine di una trattenuta già nota al divorzio e spese non provate del debitore non bastano a modificare o revocare l'assegno divorzile.",
       "date": "03/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -78,7 +78,7 @@
       "title": "Assegno unico: con affido condiviso spetta per intero al genitore collocatario",
       "link": "https://news.avvocatoandreani.it/articoli/assegno-unico-affido-condiviso-spetta-intero-genitore-collocatario-109005.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/assegno-unico-in-tribunale_large.webp",
-      "description": "Secondo la Cassazione, con collocamento prevalente del figlio l'assegno unico può spettare per intero al genitore collocatario, anche insieme al mantenimento, senza dividerlo.",
+      "description": "Per la Cassazione, con collocamento prevalente del figlio, l'assegno unico può spettare per intero al genitore collocatario, anche insieme al mantenimento, senza dividerlo con l'altro genitore.",
       "date": "17/11/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -87,7 +87,7 @@
       "title": "Divorzio congiunto: la revoca del consenso di un coniuge non rende improcedibile la domanda",
       "link": "https://news.avvocatoandreani.it/articoli/divorzio-congiunto-revoca-consenso-coniuge-non-rende-improcedibile-domanda-109015.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/divorzio-revoca-consenso-domamda-congiunta_large.webp",
-      "description": "Per la Corte d'Appello di Bologna, la revoca unilaterale del consenso al divorzio congiunto, intervenuta dopo la separazione definitiva, non rende improcedibile la domanda.",
+      "description": "Secondo la Corte d'Appello di Bologna, la revoca unilaterale del consenso al divorzio congiunto, dopo la separazione definitiva, non rende improcedibile la domanda.",
       "date": "20/11/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -96,7 +96,7 @@
       "title": "Comodato familiare: sì alla restituzione per bisogno urgente e imprevisto del comodante",
       "link": "https://news.avvocatoandreani.it/articoli/comodato-familiare-restituzione-bisogno-urgente-imprevisto-comodante-109036.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/condominio-casa/comodato-consegna-chiavi-separazione_large.webp",
-      "description": "Secondo il Tribunale di Roma, il comodante può riavere l'immobile dato alla figlia se gli sopravviene un bisogno urgente e imprevisto; escluse indennità e rimborsi non necessari.",
+      "description": "Per il Tribunale di Roma, il comodante può riavere l'immobile concesso alla figlia se gli sopravviene un bisogno urgente e imprevisto, come un peggioramento economico. Esclusa l'indennità.",
       "date": "01/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -105,7 +105,7 @@
       "title": "La riscossione di un credito ereditario è accettazione tacita di eredità",
       "link": "https://news.avvocatoandreani.it/articoli/riscossione-credito-ereditario-accettazione-tacita-eredita-109026.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/testamento-eredita-consegna-soldi_large.webp",
-      "description": "Riscuotere i canoni di locazione di immobili caduti in successione è un atto dispositivo del patrimonio ereditario, non conservativo: integra l'accettazione tacita dell'eredità.",
+      "description": "La riscossione dei canoni di locazione di immobili ereditati è considerata atto dispositivo, non conservativo, e determina l'accettazione tacita dell'eredità.",
       "date": "26/11/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -116,7 +116,7 @@
       "title": "Patrocinio infedele: quando la condotta dell'avvocato diventa reato ex art. 380 c.p.",
       "link": "https://news.avvocatoandreani.it/articoli/patrocinio-infedele-quando-condotta-avvocato-diventa-reato-art-380-108943.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/avvocati/vignetta-avvocato-assente-aula_large.webp",
-      "description": "Per la Cassazione (sent. n. 32866) il patrocinio infedele richiede una violazione consapevole dei doveri dell'avvocato e un danno al cliente, anche morale o da chance perse, collegato alla condotta.",
+      "description": "Per la Cassazione (sent. n. 32866) il patrocinio infedele richiede che l'avvocato violi consapevolmente i propri doveri e che ne derivi un danno al cliente, anche morale o di chance, legato alla sua condotta.",
       "date": "15/10/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -169,38 +169,11 @@
   ],
   "giurisprudenza": [
     {
-      "title": "Condominio: nullità e annullabilità delle delibere nel riparto delle spese e termine di impugnazione",
-      "link": "https://news.avvocatoandreani.it/articoli/condominio-nullita-annullabilita-delibere-riparto-spese-termine-impugnazione-109058.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/condominio-casa/riunione-condominiale_large.webp",
-      "description": "Una delibera con riparto delle spese errato è annullabile, non nulla: va impugnata entro 30 giorni dall'assemblea per chi era presente. È nulla solo se a maggioranza si modificano i criteri di riparto per il futuro.",
-      "date": "10/12/2026",
-      "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
-      "title": "Auto difettosa: diritto alla riduzione del prezzo",
-      "link": "https://news.avvocatoandreani.it/articoli/auto-difettosa-diritto-riduzione-prezzo-109042.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/civile/scambio-di-contanti-davanti-al-concessionario_large.webp",
-      "description": "Il concessionario che vende l'auto risponde direttamente verso l'acquirente dei difetti esistenti alla consegna, senza poter scaricare la colpa sul produttore. Se i vizi emergono subito, si presume che fossero già…",
-      "date": "03/12/2026",
-      "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
-      "title": "Disservizi telefonici: gli indennizzi AGCOM spettano anche davanti al giudice ordinario",
-      "link": "https://news.avvocatoandreani.it/articoli/disservizi-telefonici-indennizzi-agcom-spettano-anche-davanti-giudice-ordinario-109035.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/internet-ai/internet-donna-arrabbiata-senza-connessione_large.webp",
-      "description": "Il Giudice di Pace di Foggia ha riconosciuto che gli indennizzi previsti dal regolamento AGCOM per i disservizi telefonici valgono anche davanti al giudice ordinario, senza prova del danno e oltre i limiti della Carta…",
-      "date": "01/12/2026",
-      "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
-      "title": "Divieto di spostamento per restrizioni sanitare: sì al rimborso del biglietto aereo",
-      "link": "https://news.avvocatoandreani.it/articoli/divieto-spostamento-restrizioni-sanitare-rimborso-biglietto-aereo-109038.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/luoghi/richiesta-rimborso-biglietto-aereo_large.webp",
-      "description": "Il Giudice di Pace di Pomigliano d'Arco ha riconosciuto al passeggero il rimborso del biglietto aereo quando, per restrizioni sopravvenute ai viaggi, il volo non può più essere effettuato.",
-      "date": "02/12/2026",
+      "title": "Pedone investito a un metro dalle strisce: nessun concorso di colpa per la sola distanza",
+      "link": "https://news.avvocatoandreani.it/articoli/pedone-investito-metro-strisce-nessun-concorso-colpa-sola-distanza-109060.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/circolazione/pedone-auto-investimento-strisce-pedonali_large.webp",
+      "description": "La Cassazione chiarisce che un pedone investito a ridosso delle strisce non perde il diritto al risarcimento solo perché si trovava a poca distanza da esse. Conta la valutazione complessiva del caso.",
+      "date": "11/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     },
@@ -208,7 +181,7 @@
       "title": "Addebito della separazione: la crisi coniugale e onere della prova",
       "link": "https://news.avvocatoandreani.it/articoli/addebito-separazione-crisi-coniugale-onere-prova-109029.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/donna-conta-soldi-bambino-uomo_large.webp",
-      "description": "La Corte d'Appello de L'Aquila chiarisce che la violazione dei doveri coniugali non basta per l'addebito: va provato che abbia inciso causalmente sulla crisi. Imporre un budget familiare sproporzionato viola l'obbligo…",
+      "description": "La Corte d'Appello dell'Aquila precisa che per ottenere l'addebito della separazione non basta violare i doveri coniugali. Chi lo chiede deve provare che quella violazione ha causato la crisi.",
       "date": "27/11/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -217,8 +190,35 @@
       "title": "Conviventi more uxorio: i versamenti sproporzionati nel patrimonio esclusivo dell'altro vanno restituiti",
       "link": "https://news.avvocatoandreani.it/articoli/conviventi-more-uxorio-versamenti-sproporzionati-patrimonio-esclusivo-altro-vanno-restituiti-109054.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/donna-restituisce-soldi-uomo-tribunale_large.webp",
-      "description": "Il Tribunale di Brescia ha stabilito che i versamenti sproporzionati fatti al convivente nel suo patrimonio esclusivo vanno restituiti per ingiustificato arricchimento. Restano esclusi i fondi dei conti cointestati.",
+      "description": "Il Tribunale di Brescia stabilisce che i versamenti sproporzionati fatti al convivente e finiti nel suo patrimonio personale vanno restituiti. Esclusi i fondi dei conti cointestati.",
       "date": "09/12/2026",
+      "source": "news.avvocatoandreani.it",
+      "ai": true
+    },
+    {
+      "title": "Divieto di spostamento per restrizioni sanitare: sì al rimborso del biglietto aereo",
+      "link": "https://news.avvocatoandreani.it/articoli/divieto-spostamento-restrizioni-sanitare-rimborso-biglietto-aereo-109038.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/luoghi/richiesta-rimborso-biglietto-aereo_large.webp",
+      "description": "Il Giudice di Pace di Pomigliano d'Arco riconosce il rimborso del biglietto aereo quando nuove restrizioni ai viaggi impediscono di partire e il trasferimento non può più avvenire.",
+      "date": "02/12/2026",
+      "source": "news.avvocatoandreani.it",
+      "ai": true
+    },
+    {
+      "title": "Disservizi telefonici: gli indennizzi AGCOM spettano anche davanti al giudice ordinario",
+      "link": "https://news.avvocatoandreani.it/articoli/disservizi-telefonici-indennizzi-agcom-spettano-anche-davanti-giudice-ordinario-109035.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/internet-ai/internet-donna-arrabbiata-senza-connessione_large.webp",
+      "description": "Il Giudice di Pace di Foggia applica anche in tribunale il regolamento AGCOM sugli indennizzi per i disservizi telefonici, superando i limiti della Carta dei servizi e senza dover provare il danno.",
+      "date": "01/12/2026",
+      "source": "news.avvocatoandreani.it",
+      "ai": true
+    },
+    {
+      "title": "Auto difettosa: diritto alla riduzione del prezzo",
+      "link": "https://news.avvocatoandreani.it/articoli/auto-difettosa-diritto-riduzione-prezzo-109042.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/civile/scambio-di-contanti-davanti-al-concessionario_large.webp",
+      "description": "La Cassazione afferma che il concessionario che vende un'auto risponde direttamente di ogni difetto esistente alla consegna, senza poterlo addebitare al produttore. Se i vizi compaiono subito, vale una presunzione a…",
+      "date": "03/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     }
