@@ -152,7 +152,7 @@ app.innerHTML=S.map(s=>`<section class="sec" id="s-${s.id}"><h2><span class="dot
 (s.box?`<div class="box"><h3>${s.box[0]}</h3><p>${s.box[1]}</p></div>`:'')+
 (s.id==='numeri'?N.map(n=>`<div class="num"><span>${esc(n[0])}</span>${n[1]?`<a href="tel:${n[1]}">${n[1].replace(/^(\d{3})(\d+)/,'$1 $2')}</a>`:'<span></span>'}<small>${esc(n[2])}</small></div>`).join('')+
 `<div class="box"><h3>Messaggio per il familiare che chiama</h3><div class="copy" id="msg">${esc(MSG)}</div><button class="btn" id="cp" type="button">Copia</button></div>`+
-`<button id="reset" type="button">Azzera le spunte</button><p class="foot">Norme del c.p.p. controllate sul testo vigente il 16/12/2026, salvo l'art. 558 da ricontrollare.</p>`:'')+`</section>`).join('');
+`<button id="reset" type="button">Azzera le spunte</button><p class="foot">Testo vigente controllato il 16/12/2026 per gli artt. 104, 382-bis, 386, 391 e 451 c.p.p. e per la sentenza Ventrice; l'art. 558 è da ricontrollare. Prima di usare gli altri riferimenti in un atto, verificali sul testo vigente.</p>`:'')+`</section>`).join('');
 nav.innerHTML=S.map(s=>`<a href="#${s.id}" data-id="${s.id}"><span class="dot" style="background:${s.c}"></span>${s.n}</a>`).join('');
 const show=()=>{const id=(location.hash.slice(1))||'chiamata';const ok=S.some(s=>s.id===id)?id:'chiamata';
 for(const s of S){document.getElementById('s-'+s.id).classList.toggle('on',s.id===ok)}
