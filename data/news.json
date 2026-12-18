@@ -1,28 +1,10 @@
 {
   "penale": [
     {
-      "title": "Effetti della prescrizione del reato edilizio sull'ordine demolitorio",
-      "link": "https://news.avvocatoandreani.it/articoli/effetti-prescrizione-reato-edilizio-ordine-demolitorio-109063.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/demolizione-revoca-donazione-scioglimento_large.webp",
-      "description": "Il giudice dell'esecuzione può far cessare l'efficacia dell'ordine di demolizione edilizia se il reato è stato dichiarato estinto per prescrizione al posto della condanna.",
-      "date": "14/12/2026",
-      "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
-      "title": "Violenza privata: parcheggiare davanti a una porta per impedirne l'uso integra il reato",
-      "link": "https://news.avvocatoandreani.it/articoli/violenza-privata-parcheggiare-davanti-porta-impedirne-uso-integra-reato-109030.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/auto-ostruisce-accesso-negozio_large.webp",
-      "description": "Parcheggiare auto ripetutamente per impedire o rendere difficile l'uso di una porta integra il reato di violenza privata, anche se la porta è edilizialmente abusiva.",
-      "date": "30/11/2026",
-      "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
       "title": "I reati ostativi nella normativa e giurisprudenza Europea",
       "link": "https://news.avvocatoandreani.it/articoli/reati-ostativi-normativa-giurisprudenza-europea-109070.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/detenuto-disperato-bandiera-europa-consiglio-europeo_large.webp",
-      "description": "La Corte europea dei diritti dell'uomo torna a esaminare l'art. 4-bis dell'ordinamento penitenziario sui reati ostativi ai benefici, con una nuova sentenza contro l'Italia.",
+      "description": "La Corte europea dei diritti dell'uomo, con sentenza del 3 settembre 2026 nel caso Asciutto e altri c. Italia, torna a esaminare l'art. 4-bis, commi 1 e 1-bis, dell'ordinamento penitenziario sui reati ostativi, a…",
       "date": "16/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -31,37 +13,55 @@
       "title": "Incostituzionale la riduzione di remunerazione del detenuto-lavoratore a parità di prestazione",
       "link": "https://www.altalex.com/documents/2026/12/17/incostituzionale-riduzione-remunerazione-detenuto-lavoratore-parita-prestazione",
       "image": "",
-      "description": "La Corte costituzionale ha dichiarato illegittimo fissare il compenso del detenuto-lavoratore a due terzi del trattamento dei contratti collettivi, anche a parità di prestazione.",
+      "description": "La Corte costituzionale (sent. 211/2026) ha dichiarato illegittimo che la remunerazione del detenuto lavoratore sia fissata 'in misura pari' ai due terzi del contratto collettivo. Deve essere 'non inferiore' a due terzi.",
       "date": "17/12/2026",
       "source": "altalex.com",
+      "ai": true
+    },
+    {
+      "title": "Il giudice dell’udienza predibattimentale che rigetta il “patteggiamento” può partecipare al giudizio abbreviato",
+      "link": "https://www.altalex.com/documents/2026/12/18/giudice-udienza-predibattimentale-rigetta-patteggiamento-partecipare-giudizio-abbreviato",
+      "image": "",
+      "description": "La Corte costituzionale (sent. 207/2026) ha respinto le questioni sollevate: il giudice che in udienza predibattimentale ha rigettato per ragioni di merito una richiesta di patteggiamento può partecipare al successivo…",
+      "date": "18/12/2026",
+      "source": "altalex.com",
+      "ai": true
+    },
+    {
+      "title": "Effetti della prescrizione del reato edilizio sull'ordine demolitorio",
+      "link": "https://news.avvocatoandreani.it/articoli/effetti-prescrizione-reato-edilizio-ordine-demolitorio-109063.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/demolizione-revoca-donazione-scioglimento_large.webp",
+      "description": "La Cassazione (sez. III, n. 42291/2026) afferma che il giudice dell'esecuzione può dichiarare la perdita di efficacia dell'ordine di demolizione edilizia quando la condanna per il reato è stata sostituita da una…",
+      "date": "14/12/2026",
+      "source": "news.avvocatoandreani.it",
+      "ai": true
+    },
+    {
+      "title": "Violenza privata: parcheggiare davanti a una porta per impedirne l'uso integra il reato",
+      "link": "https://news.avvocatoandreani.it/articoli/violenza-privata-parcheggiare-davanti-porta-impedirne-uso-integra-reato-109030.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/auto-ostruisce-accesso-negozio_large.webp",
+      "description": "Secondo la Cassazione (sent. 41445/2026), parcheggiare ripetutamente le auto per impedire o rendere molto difficile l'uso di una porta integra il reato di violenza privata, anche se l'apertura è edilizialmente abusiva.",
+      "date": "30/11/2026",
+      "source": "news.avvocatoandreani.it",
       "ai": true
     },
     {
       "title": "Particolare tenuità del fatto: la negligenza del lavoratore non attenua l’offesa",
       "link": "https://www.altalex.com/documents/2026/12/17/particolare-tenuita-fatto-negligenza-lavoratore-non-attenua-offesa",
       "image": "",
-      "description": "Secondo la Cassazione, la negligenza del lavoratore infortunato non basta a far riconoscere la particolare tenuità del fatto se rientra nel rischio che le regole di sicurezza dovevano prevenire.",
+      "description": "Secondo la Cassazione (sent. 40635/2026), in caso di infortunio sul lavoro la negligenza del lavoratore non basta a riconoscere la particolare tenuità del fatto se rientra nel rischio che le regole di sicurezza violate…",
       "date": "17/12/2026",
       "source": "altalex.com",
-      "ai": true
-    },
-    {
-      "title": "La salvaguardia dei diritti umani",
-      "link": "https://news.avvocatoandreani.it/articoli/salvaguardia-diritti-umani-108998.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/convenzione-europea-per-l-estradizione_large.webp",
-      "description": "La Cassazione ha esaminato una richiesta di estradizione verso la Turchia alla luce della Convenzione europea sull'estradizione del 1957 e della tutela dei diritti umani fondamentali.",
-      "date": "13/11/2026",
-      "source": "news.avvocatoandreani.it",
       "ai": true
     }
   ],
   "famiglia": [
     {
-      "title": "Spese straordinarie per i figli: senza giustificativi allegati al precetto non si può agire in esecuzione",
-      "link": "https://news.avvocatoandreani.it/articoli/spese-straordinarie-figli-senza-giustificativi-allegati-precetto-non-puo-agire-esecuzione-109050.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/studio-legale-precetto-scontrini-spese_large.webp",
-      "description": "Per ottenere il rimborso pro quota delle spese straordinarie dei figli, il precetto deve allegare i giustificativi degli esborsi. Secondo il Tribunale di Como, questa mancanza non si può sanare con l'opposizione.",
-      "date": "07/12/2026",
+      "title": "Addebito al marito che gestisce da solo il reddito e impone alla moglie un budget incongruo",
+      "link": "https://news.avvocatoandreani.it/articoli/addebito-marito-che-gestisce-solo-reddito-impone-moglie-budget-incongruo-109068.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/famiglia/donna-triste-marito-soldi-bambini_large.webp",
+      "description": "Per la Corte d'Appello de L'Aquila viola i doveri coniugali il marito che, pur con redditi alti, gestisce da solo il reddito familiare, esclude la moglie e le assegna un budget sproporzionato.",
+      "date": "15/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     },
@@ -69,17 +69,17 @@
       "title": "Revisione dell'assegno divorzile: la fine di una trattenuta pensionistica non basta a revocarlo",
       "link": "https://news.avvocatoandreani.it/articoli/revisione-assegno-divorzile-fine-trattenuta-pensionistica-non-basta-revocarlo-109043.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/famiglia/assegno-divorzile-tribunale-sentenza-divorzio_large.webp",
-      "description": "La fine di una trattenuta pensionistica già nota al momento del divorzio, insieme a spese non provate del debitore, non basta a rivedere o revocare l'assegno divorzile. Lo afferma il Tribunale di Termini Imerese.",
+      "description": "Per il Tribunale di Termini Imerese, né la fine di una trattenuta sulla pensione dell'ex, già nota al divorzio, né spese nuove non provate bastano a rivedere o revocare l'assegno divorzile.",
       "date": "03/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     },
     {
-      "title": "Addebito al marito che gestisce da solo il reddito e impone alla moglie un budget incongruo",
-      "link": "https://news.avvocatoandreani.it/articoli/addebito-marito-che-gestisce-solo-reddito-impone-moglie-budget-incongruo-109068.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/famiglia/donna-triste-marito-soldi-bambini_large.webp",
-      "description": "Il marito che, pur con redditi elevati, gestisce da solo il reddito familiare, esclude la moglie e le assegna un budget sproporzionato viola i doveri di assistenza e collaborazione. Lo ha stabilito la Corte d'Appello…",
-      "date": "15/12/2026",
+      "title": "Spese straordinarie per i figli: senza giustificativi allegati al precetto non si può agire in esecuzione",
+      "link": "https://news.avvocatoandreani.it/articoli/spese-straordinarie-figli-senza-giustificativi-allegati-precetto-non-puo-agire-esecuzione-109050.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/studio-legale-precetto-scontrini-spese_large.webp",
+      "description": "Secondo il Tribunale di Como, per chiedere il rimborso pro quota delle spese straordinarie dei figli il precetto deve allegare i giustificativi: la mancanza non si sana con l'opposizione.",
+      "date": "07/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     },
@@ -87,27 +87,27 @@
       "title": "Comodato familiare: sì alla restituzione per bisogno urgente e imprevisto del comodante",
       "link": "https://news.avvocatoandreani.it/articoli/comodato-familiare-restituzione-bisogno-urgente-imprevisto-comodante-109036.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/condominio-casa/comodato-consegna-chiavi-separazione_large.webp",
-      "description": "Il comodante può riavere l'immobile concesso in uso alla figlia se sopravviene un bisogno urgente e imprevisto, come un peggioramento economico. Il Tribunale di Roma esclude indennità di occupazione e rimborsi di spese…",
+      "description": "Per il Tribunale di Roma, il comodante può riavere la casa data alla figlia se sopravviene un bisogno urgente e imprevisto, come un peggioramento economico dopo la separazione. Niente indennità di occupazione.",
       "date": "01/12/2026",
       "source": "news.avvocatoandreani.it",
+      "ai": true
+    },
+    {
+      "title": "Spese condominiali e debiti del defunto: la voltura catastale “tradisce” l’erede e sblocca il pignoramento",
+      "link": "https://www.altalex.com/documents/2026/12/18/spese-condominiali-debiti-defunto-voltura-catastale-tradisce-erede-sblocca-pignoramento",
+      "image": "",
+      "description": "Secondo la decisione, la voltura catastale compiuta da chi è solo chiamato all'eredità può integrare un'accettazione tacita, con effetti sui debiti del defunto, come quelli condominiali.",
+      "date": "18/12/2026",
+      "source": "altalex.com",
       "ai": true
     },
     {
       "title": "Costruzione sul terreno di un solo coniuge: la comunione legale non prevale sull'accessione",
       "link": "https://news.avvocatoandreani.it/articoli/costruzione-terreno-solo-coniuge-comunione-legale-non-prevale-accessione-109076.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/casa-proprieta-donna-con-valigie_large.webp",
-      "description": "Una costruzione realizzata durante il matrimonio sul terreno di un solo coniuge appartiene a quest'ultimo per accessione. Chi ha contribuito alle spese può chiedere solo la restituzione, dimostrando il proprio apporto.",
+      "description": "Per la Cassazione (ord. n. 31236/2026) la costruzione in matrimonio sul terreno di un solo coniuge appartiene a lui per accessione; l'altro, se ha pagato, può chiedere solo la restituzione, provando il suo apporto.",
       "date": "17/12/2026",
       "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
-      "title": "Abbandono del tetto coniugale",
-      "link": "https://www.altalex.com/documents/news/2026/12/10/abbandono-tetto-coniugale",
-      "image": "",
-      "description": "Spiega quando si configura l'abbandono del tetto coniugale, cioè la violazione dell'obbligo di coabitazione previsto dall'art. 143 del codice civile tra coniugi.",
-      "date": "10/12/2026",
-      "source": "altalex.com",
       "ai": true
     }
   ],
@@ -116,7 +116,7 @@
       "title": "Patrocinio infedele: quando la condotta dell'avvocato diventa reato ex art. 380 c.p.",
       "link": "https://news.avvocatoandreani.it/articoli/patrocinio-infedele-quando-condotta-avvocato-diventa-reato-art-380-108943.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/avvocati/vignetta-avvocato-assente-aula_large.webp",
-      "description": "Cassazione n. 32866/2026: il patrocinio infedele (art. 380 c.p.) richiede violazione consapevole dei doveri e un danno all'assistito, anche morale, collegato alla condotta, anche se non unica causa.",
+      "description": "Per la Cassazione, il patrocinio infedele (art. 380 c.p.) richiede una violazione consapevole dei doveri dell'avvocato e un danno al cliente legato alla condotta, anche se non unica causa.",
       "date": "15/10/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -169,28 +169,10 @@
   ],
   "giurisprudenza": [
     {
-      "title": "Compenso dell'avvocato senza accordo scritto: spettano comunque i parametri del D.M. 55/2014",
-      "link": "https://news.avvocatoandreani.it/articoli/compenso-avvocato-senza-accordo-scritto-spettano-comunque-parametri-55-2014-109067.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/avvocati/avvocato-parcella-tre-giudici-tavolo-documenti_large.webp",
-      "description": "Anche senza un accordo scritto sul compenso, l'avvocato ha diritto a essere pagato. Sono nulli solo i patti che superano le tariffe, e l'importo si calcola con il D.M. 55/2014. Se il cliente contesta la cifra, la…",
-      "date": "15/12/2026",
-      "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
-      "title": "Fondo morosi deliberato a maggioranza: nullo e non sanato dall'approvazione del rendiconto",
-      "link": "https://news.avvocatoandreani.it/articoli/fondo-morosi-deliberato-maggioranza-nullo-non-sanato-approvazione-rendiconto-109071.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/condominio-casa/condominio-salvadanaio-vuoto_large.webp",
-      "description": "L'assemblea di condominio non può decidere a maggioranza un fondo per i morosi che grava solo sui condomini in regola: la delibera è nulla. Approvare il rendiconto che include quella quota non la sana, e il giudice può…",
-      "date": "16/12/2026",
-      "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
       "title": "Pedone investito a un metro dalle strisce: nessun concorso di colpa per la sola distanza",
       "link": "https://news.avvocatoandreani.it/articoli/pedone-investito-metro-strisce-nessun-concorso-colpa-sola-distanza-109060.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/circolazione/pedone-auto-investimento-strisce-pedonali_large.webp",
-      "description": "Il pedone che attraversa vicino alle strisce pedonali può contare sul rispetto delle regole sulla precedenza. La sola breve distanza dalle strisce non basta a farne derivare un concorso di colpa nell'incidente.",
+      "description": "Il pedone che attraversa vicino alle strisce, anche a un metro di distanza, può contare sul rispetto delle regole sulla precedenza. Secondo la Cassazione la sola breve distanza non basta a dargli colpa.",
       "date": "11/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -199,8 +181,35 @@
       "title": "Conviventi more uxorio: i versamenti sproporzionati nel patrimonio esclusivo dell'altro vanno restituiti",
       "link": "https://news.avvocatoandreani.it/articoli/conviventi-more-uxorio-versamenti-sproporzionati-patrimonio-esclusivo-altro-vanno-restituiti-109054.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/donna-restituisce-soldi-uomo-tribunale_large.webp",
-      "description": "Il Tribunale di Brescia ha stabilito che i trasferimenti di denaro sproporzionati al convivente, finiti nel suo patrimonio esclusivo, vanno restituiti per ingiustificato arricchimento. Restano esclusi i fondi dei conti…",
+      "description": "Tra conviventi non sposati, i trasferimenti di somme sproporzionate sul patrimonio esclusivo dell'altro devono essere restituiti. Restano esclusi i fondi dei conti cointestati, usati per la vita comune.",
       "date": "09/12/2026",
+      "source": "news.avvocatoandreani.it",
+      "ai": true
+    },
+    {
+      "title": "Libertà vigilata applicabile al seminfermo di mente anche in caso di contravvenzione",
+      "link": "https://www.altalex.com/documents/news/2026/12/17/liberta-vigilata-applicabile-seminfermo-mente-contravvenzione",
+      "image": "",
+      "description": "La libertà vigilata può essere applicata al seminfermo di mente anche quando il reato è una contravvenzione. Secondo la Cassazione la legge non distingue tra delitti e contravvenzioni.",
+      "date": "17/12/2026",
+      "source": "altalex.com",
+      "ai": true
+    },
+    {
+      "title": "Fondo morosi deliberato a maggioranza: nullo e non sanato dall'approvazione del rendiconto",
+      "link": "https://news.avvocatoandreani.it/articoli/fondo-morosi-deliberato-maggioranza-nullo-non-sanato-approvazione-rendiconto-109071.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/condominio-casa/condominio-salvadanaio-vuoto_large.webp",
+      "description": "In condominio, un fondo per i morosi non può essere deciso a maggioranza e far pagare solo i condomini in regola. Una delibera di questo tipo è nulla e l'approvazione del rendiconto non la sana.",
+      "date": "16/12/2026",
+      "source": "news.avvocatoandreani.it",
+      "ai": true
+    },
+    {
+      "title": "Compenso dell'avvocato senza accordo scritto: spettano comunque i parametri del D.M. 55/2014",
+      "link": "https://news.avvocatoandreani.it/articoli/compenso-avvocato-senza-accordo-scritto-spettano-comunque-parametri-55-2014-109067.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/avvocati/avvocato-parcella-tre-giudici-tavolo-documenti_large.webp",
+      "description": "Anche senza accordo scritto, l'avvocato ha diritto al compenso. Il Tribunale di Napoli applica le tariffe del D.M. 55/2014 e annulla solo i patti che le superano.",
+      "date": "15/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     },
@@ -208,18 +217,9 @@
       "title": "Assemblea condominiale convocata in un «locale da definire»: la delibera è annullabile",
       "link": "https://news.avvocatoandreani.it/articoli/assemblea-condominiale-convocata-locale-definire-delibera-annullabile-109074.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/condominio-casa/avviso-condominiale-data-senza-luogo_large.webp",
-      "description": "Il Tribunale di Napoli ha stabilito che una delibera assunta in un'assemblea convocata in un «locale da definire» è annullabile. L'avviso deve indicare un luogo preciso fin dall'inizio, e indicarlo solo nel verbale non…",
+      "description": "Le delibere prese in un'assemblea convocata in un luogo non precisato sono annullabili. L'avviso deve indicare fin dall'inizio un luogo certo, e non basta indicarlo nel verbale.",
       "date": "17/12/2026",
       "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
-      "title": "Lastrico solare parzialmente aggettante: quando si possono ripartire separatamente le spese?",
-      "link": "https://www.altalex.com/documents/news/2026/12/17/lastrico-solare-parzialmente-aggettante-quando-possono-ripartire-separatamente-spese",
-      "image": "",
-      "description": "Il Tribunale di Roma ha annullato il riparto delle spese di manutenzione di un terrazzo. Il criterio dell'art. 1126 c.c. vale anche per la parte che sporge dalla facciata, perché il lastrico solare ha una funzione…",
-      "date": "17/12/2026",
-      "source": "altalex.com",
       "ai": true
     }
   ]
