@@ -1,20 +1,11 @@
 {
   "penale": [
     {
-      "title": "41 bis, no ai permessi: la Consulta smonta la favola delle porte girevoli",
-      "link": "https://www.ildubbio.news/news/carcere/53888/41-bis-no-ai-permessi-la-consulta-smonta-la-favola-delle-porte-girevoli.html",
-      "image": "https://www.ildubbio.news/resizer/300/200/true/import/2024_12_11/1765737607255.webp--41_bis__no_ai_permessi__la_consulta_smonta_la_favola_delle_porte_girevoli.webp",
-      "description": "Con la sentenza n. 221 la Corte costituzionale chiarisce che, finché dura il regime del 41 bis, il detenuto sottoposto a tale regime non può ottenere permessi premio.",
-      "date": "18/12/2026",
-      "source": "ildubbio.news",
-      "ai": true
-    },
-    {
-      "title": "Il giudice dell’udienza predibattimentale che rigetta il “patteggiamento” può partecipare al giudizio abbreviato",
-      "link": "https://www.altalex.com/documents/2026/12/18/giudice-udienza-predibattimentale-rigetta-patteggiamento-partecipare-giudizio-abbreviato",
+      "title": "La ratio del ''però non volevo'' nel delitto di violenza sessuale",
+      "link": "https://www.altalex.com/documents/news/2026/12/21/ratio-pero-non-volevo-delitto-violenza-sessuale",
       "image": "",
-      "description": "Con la sentenza n. 207/2026 la Corte costituzionale respinge i dubbi di legittimità: il giudice che ha bocciato un patteggiamento per motivi di merito può comunque partecipare al giudizio abbreviato.",
-      "date": "18/12/2026",
+      "description": "L'articolo ricostruisce come la giurisprudenza ha interpretato la violenza sessuale (art. 609-bis c.p.), analizzando il ruolo della revoca del consenso e il principio dell'affirmative consent.",
+      "date": "21/12/2026",
       "source": "altalex.com",
       "ai": true
     },
@@ -22,7 +13,7 @@
       "title": "Fuga all'alt della polizia: il passeggero può rispondere in concorso con il conducente",
       "link": "https://news.avvocatoandreani.it/articoli/fuga-alt-polizia-passeggero-puo-rispondere-concorso-conducente-109080.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/corsa-in-fuga-sulla-strada-di-campagna_large.webp",
-      "description": "Cassazione n. 44705: anche il passeggero può rispondere in concorso nel reato di fuga all'alt se il suo comportamento mostra di aderire a quello del conducente, ad esempio scappando a piedi.",
+      "description": "Secondo la Cassazione (sent. 44705/2026), il passeggero può rispondere in concorso con il conducente nel reato di fuga all'alt se la sua condotta mostra adesione, ad esempio fuggendo a piedi dopo l'arresto.",
       "date": "21/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -31,7 +22,7 @@
       "title": "Violenza privata: parcheggiare davanti a una porta per impedirne l'uso integra il reato",
       "link": "https://news.avvocatoandreani.it/articoli/violenza-privata-parcheggiare-davanti-porta-impedirne-uso-integra-reato-109030.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/auto-ostruisce-accesso-negozio_large.webp",
-      "description": "Cassazione n. 41445: parcheggiare ripetutamente auto per impedire l'uso di una porta integra il reato di violenza privata, anche se l'apertura è abusiva dal punto di vista edilizio.",
+      "description": "Secondo la Cassazione (sent. 41445/2026), parcheggiare ripetutamente auto per impedire l'uso di una porta integra il reato di violenza privata, anche se la porta è edilizialmente abusiva.",
       "date": "30/11/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -40,18 +31,27 @@
       "title": "Effetti della prescrizione del reato edilizio sull'ordine demolitorio",
       "link": "https://news.avvocatoandreani.it/articoli/effetti-prescrizione-reato-edilizio-ordine-demolitorio-109063.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/demolizione-revoca-donazione-scioglimento_large.webp",
-      "description": "Cass. n. 42291: il giudice dell'esecuzione può far venire meno l'ordine di demolizione di un abuso edilizio quando, al posto della condanna, il reato è stato dichiarato estinto per prescrizione.",
+      "description": "Secondo la Cassazione (sent. 42291/2026), il giudice dell'esecuzione può dichiarare inefficace l'ordine di demolizione quando il reato edilizio è estinto per prescrizione e la condanna è stata sostituita.",
       "date": "14/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     },
     {
-      "title": "Subappalto illecito: la configurazione del reato prescinde da soglie quantitative",
-      "link": "https://www.altalex.com/documents/2026/12/21/subappalto-illecito-configurazione-reato-prescinde-soglie-quantitative",
-      "image": "",
-      "description": "Cass. n. 42286: il reato di subappalto illecito sussiste anche quando non sono superate le soglie quantitative previste dal Codice dei contratti pubblici.",
+      "title": "I reati ostativi nella normativa e giurisprudenza Europea",
+      "link": "https://news.avvocatoandreani.it/articoli/reati-ostativi-normativa-giurisprudenza-europea-109070.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/detenuto-disperato-bandiera-europa-consiglio-europeo_large.webp",
+      "description": "La Corte europea dei diritti dell'uomo (sentenza del 3/9/2026, caso Asciutto e altri c. Italia) torna sull'art. 4-bis Ord. pen. sui reati ostativi, a distanza di anni dalla decisione del 2019.",
+      "date": "16/12/2026",
+      "source": "news.avvocatoandreani.it",
+      "ai": true
+    },
+    {
+      "title": "Giustizia riparativa: funzione e utilità della 'vittima surrogata'",
+      "link": "https://news.avvocatoandreani.it/articoli/giustizia-riparativa-funzione-utilita-vittima-surrogata-109079.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/penale/detenuto-persone-offese-giudice-incontro-carcere_large.webp",
+      "description": "Se la persona offesa rifiuta la giustizia riparativa, l'imputato deve dimostrare l'utilità di un percorso alternativo che coinvolga i familiari della vittima o una vittima surrogata.",
       "date": "21/12/2026",
-      "source": "altalex.com",
+      "source": "news.avvocatoandreani.it",
       "ai": true
     }
   ],
@@ -60,7 +60,7 @@
       "title": "Violenza in famiglia, addebito “senza sconti”",
       "link": "https://www.altalex.com/documents/2026/12/22/violenza-famiglia-addebito-senza-sconti",
       "image": "",
-      "description": "Reiterate violenze fisiche e morali di un coniuge sull'altro violano gravemente i doveri matrimoniali. Per questo bastano a giustificare la separazione con addebito, senza dover valutare il comportamento della vittima.",
+      "description": "Reiterate violenze fisiche e morali di un coniuge sull'altro bastano, da sole, a fondare la separazione con addebito: il giudice non deve confrontarle con il comportamento della vittima.",
       "date": "22/12/2026",
       "source": "altalex.com",
       "ai": true
@@ -69,7 +69,7 @@
       "title": "Assegno divorzile: cessato il mantenimento dei figli, l'ex coniuge può ottenere l'aumento",
       "link": "https://news.avvocatoandreani.it/articoli/assegno-divorzile-cessato-mantenimento-figli-coniuge-puo-ottenere-aumento-109085.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/assegno-da-800-euro-in-tribunale_large.webp",
-      "description": "La Corte d'Appello di Roma ha stabilito che, dopo la cessazione del mantenimento dei figli, l'ex coniuge senza altri redditi, che si è dedicato alla famiglia, può ottenere un aumento dell'assegno divorzile.",
+      "description": "Cessato il mantenimento dei figli, l'obbligato sta meglio economicamente: per la Corte d'Appello di Roma ciò può giustificare l'aumento dell'assegno divorzile all'ex coniuge senza altri redditi.",
       "date": "22/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -78,7 +78,7 @@
       "title": "Revisione dell'assegno divorzile: la fine di una trattenuta pensionistica non basta a revocarlo",
       "link": "https://news.avvocatoandreani.it/articoli/revisione-assegno-divorzile-fine-trattenuta-pensionistica-non-basta-revocarlo-109043.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/famiglia/assegno-divorzile-tribunale-sentenza-divorzio_large.webp",
-      "description": "Il Tribunale di Termini Imerese ha stabilito che l'aumento della pensione dell'ex coniuge e nuove spese non provate del debitore non bastano a rivedere o revocare l'assegno divorzile.",
+      "description": "Per il Tribunale di Termini Imerese, la fine di una trattenuta già nota al divorzio e le nuove spese del debitore non provate nel loro aggravio non giustificano la revisione o la revoca dell'assegno.",
       "date": "03/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -87,7 +87,7 @@
       "title": "Spese straordinarie per i figli: senza giustificativi allegati al precetto non si può agire in esecuzione",
       "link": "https://news.avvocatoandreani.it/articoli/spese-straordinarie-figli-senza-giustificativi-allegati-precetto-non-puo-agire-esecuzione-109050.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/studio-legale-precetto-scontrini-spese_large.webp",
-      "description": "Secondo il Tribunale di Como, per chiedere il rimborso pro quota delle spese straordinarie dei figli, il precetto deve allegare i giustificativi. Questa mancanza non può essere sanata con l'opposizione.",
+      "description": "Per il rimborso pro quota delle spese straordinarie dei figli, il precetto deve allegare i giustificativi degli esborsi: secondo il Tribunale di Como il vizio non è sanabile in opposizione.",
       "date": "07/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -96,7 +96,7 @@
       "title": "Addebito al marito che gestisce da solo il reddito e impone alla moglie un budget incongruo",
       "link": "https://news.avvocatoandreani.it/articoli/addebito-marito-che-gestisce-solo-reddito-impone-moglie-budget-incongruo-109068.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/famiglia/donna-triste-marito-soldi-bambini_large.webp",
-      "description": "La Corte d'Appello de L'Aquila ha stabilito che il marito che gestisce da solo il reddito familiare, esclude la moglie e le assegna un budget sproporzionato viola gli obblighi di assistenza e collaborazione.",
+      "description": "Viola i doveri di assistenza e collaborazione il marito che, pur con redditi elevati, controlla da solo il reddito familiare, esclude la moglie e le assegna un budget sproporzionato.",
       "date": "15/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -105,7 +105,7 @@
       "title": "Spese condominiali e debiti del defunto: la voltura catastale “tradisce” l’erede e sblocca il pignoramento",
       "link": "https://www.altalex.com/documents/2026/12/18/spese-condominiali-debiti-defunto-voltura-catastale-tradisce-erede-sblocca-pignoramento",
       "image": "",
-      "description": "Un atto come la voltura catastale, compiuto dal chiamato all'eredità, può essere valutato come accettazione tacita. In tal caso l'erede risponde dei debiti del defunto, anche con pignoramento.",
+      "description": "Un atto come la voltura catastale, che presuppone la volontà di accettare, può valere come accettazione tacita dell'eredità e rendere l'erede responsabile dei debiti del defunto.",
       "date": "18/12/2026",
       "source": "altalex.com",
       "ai": true
@@ -116,7 +116,7 @@
       "title": "Patrocinio infedele: quando la condotta dell'avvocato diventa reato ex art. 380 c.p.",
       "link": "https://news.avvocatoandreani.it/articoli/patrocinio-infedele-quando-condotta-avvocato-diventa-reato-art-380-108943.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/avvocati/vignetta-avvocato-assente-aula_large.webp",
-      "description": "Secondo la Cassazione (sent. n. 32866/2026) il patrocinio infedele (art. 380 c.p.) richiede una violazione consapevole dei doveri e un danno al cliente, anche morale, causato dalla condotta.",
+      "description": "Cassazione n. 32866/2026: patrocinio infedele (art. 380 c.p.) richiede la consapevole violazione dei doveri dell'avvocato e un danno al cliente, anche morale o da chance perse, causato dalla condotta.",
       "date": "15/10/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
@@ -169,11 +169,29 @@
   ],
   "giurisprudenza": [
     {
-      "title": "Conviventi more uxorio: i versamenti sproporzionati nel patrimonio esclusivo dell'altro vanno restituiti",
-      "link": "https://news.avvocatoandreani.it/articoli/conviventi-more-uxorio-versamenti-sproporzionati-patrimonio-esclusivo-altro-vanno-restituiti-109054.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/donna-restituisce-soldi-uomo-tribunale_large.webp",
-      "description": "Le somme versate in modo sproporzionato al convivente, finite nel suo patrimonio esclusivo, vanno restituite per ingiustificato arricchimento. Esclusi i conti cointestati, destinati alla vita in comune.",
-      "date": "09/12/2026",
+      "title": "Infiltrazioni in condominio: il danno per mancato godimento della casa si prova anche per presunzioni",
+      "link": "https://news.avvocatoandreani.it/articoli/infiltrazioni-condominio-danno-mancato-godimento-casa-prova-anche-presunzioni-109087.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/condominio-casa/inquilini-tra-muffa-e-infiltrazioni-1_large.webp",
+      "description": "Il danno da casa inagibile per infiltrazioni non si presume: il proprietario può provarlo con presunzioni semplici, come il valore d'affitto o le spese per un'altra abitazione. Decide il giudice.",
+      "date": "23/12/2026",
+      "source": "news.avvocatoandreani.it",
+      "ai": true
+    },
+    {
+      "title": "Applicabilità della cedolare secca ai contratti di locazione a uso foresteria: la risposta positiva delle SS.UU.",
+      "link": "https://www.altalex.com/documents/2026/12/22/applicabilita-cedolare-secca-contratti-locazione-uso-foresteria-risposta-positiva-ss-uu",
+      "image": "",
+      "description": "Le Sezioni Unite della Cassazione hanno stabilito che la cedolare secca si applica anche ai contratti di locazione ad uso foresteria, risolvendo una questione di particolare importanza.",
+      "date": "22/12/2026",
+      "source": "altalex.com",
+      "ai": true
+    },
+    {
+      "title": "Scale condominiali: se servono a un solo appartamento fin dall'origine non sono parti comuni",
+      "link": "https://news.avvocatoandreani.it/articoli/scale-condominiali-servono-solo-appartamento-fin-origine-non-sono-parti-comuni-109082.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/condominio-casa/condominio-atrio-donna-pianta_large.webp",
+      "description": "Le scale che servono da sempre un solo appartamento non sono parti comuni del condominio. Per escluderle non serve un titolo contrario: basta dimostrare lo stato dei luoghi, anche con testimonianze.",
+      "date": "21/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     },
@@ -181,8 +199,17 @@
       "title": "Costruzione sul terreno di un solo coniuge: la comunione legale non prevale sull'accessione",
       "link": "https://news.avvocatoandreani.it/articoli/costruzione-terreno-solo-coniuge-comunione-legale-non-prevale-accessione-109076.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/casa-proprieta-donna-con-valigie_large.webp",
-      "description": "Casa costruita durante il matrimonio sul terreno di un solo coniuge appartiene a quest'ultimo per accessione. Chi ha contribuito alle spese può solo chiedere la restituzione, provando il proprio apporto.",
+      "description": "Se la casa viene costruita durante il matrimonio sul terreno di un solo coniuge, appartiene a quest'ultimo. Chi ha pagato parte delle spese può chiedere la restituzione, ma deve provare il proprio contributo.",
       "date": "17/12/2026",
+      "source": "news.avvocatoandreani.it",
+      "ai": true
+    },
+    {
+      "title": "Conviventi more uxorio: i versamenti sproporzionati nel patrimonio esclusivo dell'altro vanno restituiti",
+      "link": "https://news.avvocatoandreani.it/articoli/conviventi-more-uxorio-versamenti-sproporzionati-patrimonio-esclusivo-altro-vanno-restituiti-109054.html",
+      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/famiglia/donna-restituisce-soldi-uomo-tribunale_large.webp",
+      "description": "Versamenti molto sproporzionati al convivente, finiti nel suo patrimonio personale, vanno restituiti per ingiustificato arricchimento. Esclusi i fondi dei conti cointestati, usati per la vita comune.",
+      "date": "09/12/2026",
       "source": "news.avvocatoandreani.it",
       "ai": true
     },
@@ -190,36 +217,9 @@
       "title": "Compenso dell'avvocato senza accordo scritto: spettano comunque i parametri del D.M. 55/2014",
       "link": "https://news.avvocatoandreani.it/articoli/compenso-avvocato-senza-accordo-scritto-spettano-comunque-parametri-55-2014-109067.html",
       "image": "https://news.avvocatoandreani.it/public/images/blog/avvocati/avvocato-parcella-tre-giudici-tavolo-documenti_large.webp",
-      "description": "Senza accordo scritto l'avvocato ha diritto al compenso, calcolato con i parametri del D.M. 55/2014. Nulli solo i patti oltre tariffa. Se il cliente contesta l'importo, non opera la prescrizione presuntiva.",
+      "description": "Senza accordo scritto il compenso dell'avvocato è comunque dovuto, secondo i parametri del D.M. 55/2014. Sono nulli solo i patti oltre le tariffe. Se l'importo è contestato, non scatta la prescrizione presuntiva.",
       "date": "15/12/2026",
       "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
-      "title": "Scale condominiali: se servono a un solo appartamento fin dall'origine non sono parti comuni",
-      "link": "https://news.avvocatoandreani.it/articoli/scale-condominiali-servono-solo-appartamento-fin-origine-non-sono-parti-comuni-109082.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/condominio-casa/condominio-atrio-donna-pianta_large.webp",
-      "description": "Le scale che servono in modo esclusivo un solo appartamento fin dalla nascita del condominio non sono parti comuni. Basta provare lo stato dei luoghi, anche con testimoni, senza titolo contrario.",
-      "date": "21/12/2026",
-      "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
-      "title": "Fondo morosi deliberato a maggioranza: nullo e non sanato dall'approvazione del rendiconto",
-      "link": "https://news.avvocatoandreani.it/articoli/fondo-morosi-deliberato-maggioranza-nullo-non-sanato-approvazione-rendiconto-109071.html",
-      "image": "https://news.avvocatoandreani.it/public/images/blog/scene/condominio-casa/condominio-salvadanaio-vuoto_large.webp",
-      "description": "L'assemblea non può creare a maggioranza un fondo morosi pagato solo dai condomini in regola: la delibera è nulla e può essere rilevata d'ufficio. Approvare il rendiconto che include la quota non la sana.",
-      "date": "16/12/2026",
-      "source": "news.avvocatoandreani.it",
-      "ai": true
-    },
-    {
-      "title": "Garanzia del compratore: si applica anche se i vizi sono nelle parti comuni",
-      "link": "https://www.altalex.com/documents/news/2026/12/22/garanzia-compratore-si-applica-anche-se-vizi-sono-parti-comuni",
-      "image": "",
-      "description": "Il venditore risponde dei difetti nelle parti condominiali quando questi producono effetti sull'immobile venduto: la garanzia per il compratore vale anche in questo caso.",
-      "date": "22/12/2026",
-      "source": "altalex.com",
       "ai": true
     }
   ]
